@@ -1,0 +1,10 @@
+/target/
+**/*.rs.bk
+*.pdb
+*.exe
+*.dll
+*.png
+.vs/
+.vscode/
+.DS_Store
+Thumbs.db

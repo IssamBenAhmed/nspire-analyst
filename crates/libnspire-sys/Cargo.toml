@@ -1,0 +1,11 @@
+[package]
+name = "libnspire-sys"
+version = "0.3.4"
+edition = "2021"
+links = "nspire"
+
+[dependencies]
+libusb1-sys = { version = "0.7", features = ["vendored"] }
+
+[build-dependencies]
+cc = { version = "1.0", features = ["parallel"] }

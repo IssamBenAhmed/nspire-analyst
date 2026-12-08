@@ -1,0 +1,14 @@
+[package]
+name = "nspire-win"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+ctrlc = "3.4"
+nspire-transport = { path = "../nspire-transport" }
+nspire-vfs = { path = "../nspire-vfs" }
+windows = { version = "0.61", features = ["Win32_Foundation"] }
+winfsp = "0.13"
+
+[build-dependencies]
+winfsp = "0.13"

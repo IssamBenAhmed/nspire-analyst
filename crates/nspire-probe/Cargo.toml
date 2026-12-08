@@ -1,0 +1,11 @@
+[package]
+name = "nspire-probe"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+winfsp = "0.13"
+rusb = { version = "0.9", features = ["vendored"] }
+
+[build-dependencies]
+winfsp = "0.13"

@@ -1,0 +1,10 @@
+[package]
+name = "nspire-transport"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+libnspire-sys = { path = "../libnspire-sys" }
+rusb = { version = "0.9", features = ["vendored"] }
+serde_json = "1"
+thiserror = "2"

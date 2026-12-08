@@ -1,0 +1,8 @@
+[package]
+name = "nspire-vfs"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+nspire-transport = { path = "../nspire-transport" }
+thiserror = "2"
